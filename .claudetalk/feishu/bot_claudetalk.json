@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "4d624bce-b384-487a-aa3b-6342f3d167fb",
+    "from": "claude code",
+    "chatId": "oc_44ba0d81afa9189a67ef99d0bce1124d",
+    "messageId": "om_x100b7ee56f2d2cacb4f866556d76cec",
+    "message": "可以",
+    "createdAt": 1797067296712,
+    "traceId": "a7db9bd9",
+    "isGroup": false
+  }
+]
