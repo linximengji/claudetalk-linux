@@ -1,15 +1,15 @@
 {
   "oc_44ba0d81afa9189a67ef99d0bce1124d\u0000/home/ubuntu/projects/claudetalk\u0000default\u0000feishu\u0000claude code": {
     "sessionId": "d1d24273-a86d-407a-bf42-49778773eea8",
-    "lastActiveAt": 1797552691507,
+    "lastActiveAt": 1797552756593,
     "isGroup": false,
     "conversationId": "oc_44ba0d81afa9189a67ef99d0bce1124d",
     "userId": "claude code",
     "subagentEnabled": false,
     "channel": "feishu",
     "cumulatedInputTokens": 127874,
-    "toolCallCount": 12,
+    "toolCallCount": 13,
     "lastMessage": "继续",
-    "lastReply": "API Error: 402 Insufficient Balance (request_id: f3acec79-5f6e-4d6d-99e9-9c6b46bc95a4)"
+    "lastReply": "API Error: 402 Insufficient Balance (request_id: 38c76758-4775-4c44-a986-64a8a374a750)"
   }
 }
