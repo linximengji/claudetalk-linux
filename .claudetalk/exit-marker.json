@@ -1,8 +1,8 @@
 {
   "type": "unhandledRejection",
-  "ts": "2026-10-16T16:02:19.111Z",
+  "ts": "2026-12-16T00:43:28.775Z",
   "pid": 3191201,
-  "uptime_s": 3252543,
+  "uptime_s": 8467813,
   "startup_phases": [
     "initLogFile",
     "loadConfig",
