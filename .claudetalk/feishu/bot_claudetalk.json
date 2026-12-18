@@ -1,15 +1,5 @@
 [
   {
-    "id": "98765915-137f-4e04-9acc-1b560dc9ff00",
-    "from": "claude code",
-    "chatId": "oc_44ba0d81afa9189a67ef99d0bce1124d",
-    "messageId": "om_x100b7d73ec4f68a0b1b2b62b3355aff",
-    "message": "继续",
-    "createdAt": 1797552683112,
-    "traceId": "23d9b22f",
-    "isGroup": false
-  },
-  {
     "id": "c98c8faa-b136-4830-841f-50c2ef77a470",
     "from": "claude code",
     "chatId": "oc_44ba0d81afa9189a67ef99d0bce1124d",
