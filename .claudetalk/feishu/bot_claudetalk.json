@@ -8,5 +8,15 @@
     "createdAt": 1797552683112,
     "traceId": "23d9b22f",
     "isGroup": false
+  },
+  {
+    "id": "c98c8faa-b136-4830-841f-50c2ef77a470",
+    "from": "claude code",
+    "chatId": "oc_44ba0d81afa9189a67ef99d0bce1124d",
+    "messageId": "om_x100b7d73e71300a4b1aec6fdc2abba3",
+    "message": "继续",
+    "createdAt": 1797552799147,
+    "traceId": "9ea99b68",
+    "isGroup": false
   }
 ]
